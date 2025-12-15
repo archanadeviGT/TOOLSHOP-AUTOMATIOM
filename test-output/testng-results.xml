@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-12T15:18:29 GST" name="Suite" finished-at="2025-12-12T15:21:55 GST" duration-ms="205815">
+    <groups>
+    </groups>
+    <test started-at="2025-12-12T15:18:29 GST" name="Test" finished-at="2025-12-12T15:21:55 GST" duration-ms="205815">
+      <class name="testcases.LoginNegativeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:06 GST" name="setUp" finished-at="2025-12-12T15:19:10 GST" duration-ms="4379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidEmail()[pri:1, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:10 GST" name="testInvalidEmail" finished-at="2025-12-12T15:19:13 GST" duration-ms="2622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:13 GST" name="tearDown" finished-at="2025-12-12T15:19:13 GST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:13 GST" name="setUp" finished-at="2025-12-12T15:19:15 GST" duration-ms="2147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword()[pri:2, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:15 GST" name="testInvalidPassword" finished-at="2025-12-12T15:19:19 GST" duration-ms="3350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:19 GST" name="tearDown" finished-at="2025-12-12T15:19:19 GST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:19 GST" name="setUp" finished-at="2025-12-12T15:19:22 GST" duration-ms="3263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyEmail()[pri:3, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:22 GST" name="testEmptyEmail" finished-at="2025-12-12T15:19:24 GST" duration-ms="1420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:24 GST" name="tearDown" finished-at="2025-12-12T15:19:24 GST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:24 GST" name="setUp" finished-at="2025-12-12T15:19:27 GST" duration-ms="2798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyPassword()[pri:4, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:27 GST" name="testEmptyPassword" finished-at="2025-12-12T15:19:28 GST" duration-ms="1379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:28 GST" name="tearDown" finished-at="2025-12-12T15:19:29 GST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:29 GST" name="setUp" finished-at="2025-12-12T15:19:32 GST" duration-ms="3441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBothFieldsEmpty()[pri:5, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:32 GST" name="testBothFieldsEmpty" finished-at="2025-12-12T15:19:34 GST" duration-ms="1585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBothFieldsEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginNegativeTest@13c9d689]" started-at="2025-12-12T15:19:34 GST" name="tearDown" finished-at="2025-12-12T15:19:34 GST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.LoginNegativeTest -->
+      <class name="testcases.CartAndCheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:34 GST" name="setUp" finished-at="2025-12-12T15:19:37 GST" duration-ms="3438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addRemoveCheckoutTest()[pri:1, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:37 GST" name="addRemoveCheckoutTest" finished-at="2025-12-12T15:19:39 GST" duration-ms="1557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addRemoveCheckoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:39 GST" name="tearDown" finished-at="2025-12-12T15:19:39 GST" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:39 GST" name="setUp" finished-at="2025-12-12T15:19:42 GST" duration-ms="2339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchBoxTest()[pri:2, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:42 GST" name="searchBoxTest" finished-at="2025-12-12T15:19:48 GST" duration-ms="6671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchBoxTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:48 GST" name="tearDown" finished-at="2025-12-12T15:19:49 GST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:49 GST" name="setUp" finished-at="2025-12-12T15:19:53 GST" duration-ms="3899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="selectDropdownTest()[pri:3, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:53 GST" name="selectDropdownTest" finished-at="2025-12-12T15:19:54 GST" duration-ms="1152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDropdownTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:54 GST" name="tearDown" finished-at="2025-12-12T15:19:54 GST" duration-ms="287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:54 GST" name="setUp" finished-at="2025-12-12T15:19:57 GST" duration-ms="3098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickPaginationByLinkText()[pri:4, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:19:57 GST" name="clickPaginationByLinkText" finished-at="2025-12-12T15:20:09 GST" duration-ms="12299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickPaginationByLinkText -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:09 GST" name="tearDown" finished-at="2025-12-12T15:20:10 GST" duration-ms="386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:10 GST" name="setUp" finished-at="2025-12-12T15:20:13 GST" duration-ms="3632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="footerWindowHandlingTest()[pri:5, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:13 GST" name="footerWindowHandlingTest" finished-at="2025-12-12T15:20:33 GST" duration-ms="19878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- footerWindowHandlingTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:33 GST" name="tearDown" finished-at="2025-12-12T15:20:34 GST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:34 GST" name="setUp" finished-at="2025-12-12T15:20:37 GST" duration-ms="3080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testingGuideHeaderTest()[pri:6, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:37 GST" name="testingGuideHeaderTest" finished-at="2025-12-12T15:20:40 GST" duration-ms="3314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testingGuideHeaderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:40 GST" name="tearDown" finished-at="2025-12-12T15:20:40 GST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:40 GST" name="setUp" finished-at="2025-12-12T15:20:44 GST" duration-ms="3549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="bugHuntingTest()[pri:7, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:44 GST" name="bugHuntingTest" finished-at="2025-12-12T15:20:52 GST" duration-ms="8305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bugHuntingTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:52 GST" name="tearDown" finished-at="2025-12-12T15:20:53 GST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:53 GST" name="setUp" finished-at="2025-12-12T15:20:56 GST" duration-ms="3004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="languageTranslatorTest()[pri:8, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:56 GST" name="languageTranslatorTest" finished-at="2025-12-12T15:20:57 GST" duration-ms="877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- languageTranslatorTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:57 GST" name="tearDown" finished-at="2025-12-12T15:20:57 GST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:20:57 GST" name="setUp" finished-at="2025-12-12T15:21:01 GST" duration-ms="4065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="categoryPowerToolsTest()[pri:9, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:01 GST" name="categoryPowerToolsTest" finished-at="2025-12-12T15:21:02 GST" duration-ms="772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoryPowerToolsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:02 GST" name="tearDown" finished-at="2025-12-12T15:21:02 GST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:02 GST" name="setUp" finished-at="2025-12-12T15:21:04 GST" duration-ms="2642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="contactFormTest()[pri:10, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:04 GST" name="contactFormTest" finished-at="2025-12-12T15:21:07 GST" duration-ms="3029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactFormTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:07 GST" name="tearDown" finished-at="2025-12-12T15:21:08 GST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:08 GST" name="setUp" finished-at="2025-12-12T15:21:11 GST" duration-ms="3242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="contactFormPositiveTest()[pri:11, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:11 GST" name="contactFormPositiveTest" finished-at="2025-12-12T15:21:15 GST" duration-ms="3473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactFormPositiveTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest@3754a4bf]" started-at="2025-12-12T15:21:15 GST" name="tearDown" finished-at="2025-12-12T15:21:15 GST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.CartAndCheckoutTest -->
+      <class name="testcases.EndToEndPurchaseTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.EndToEndPurchaseTest@62379589]" started-at="2025-12-12T15:21:15 GST" name="setUp" finished-at="2025-12-12T15:21:18 GST" duration-ms="3222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFullPurchaseFlow()[pri:0, instance:testcases.EndToEndPurchaseTest@62379589]" started-at="2025-12-12T15:21:18 GST" name="testFullPurchaseFlow" finished-at="2025-12-12T15:21:33 GST" duration-ms="14808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFullPurchaseFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.EndToEndPurchaseTest@62379589]" started-at="2025-12-12T15:21:33 GST" name="tearDown" finished-at="2025-12-12T15:21:33 GST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.EndToEndPurchaseTest -->
+      <class name="testcases.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginPageTest@28701274]" started-at="2025-12-12T15:19:01 GST" name="setUp" finished-at="2025-12-12T15:19:03 GST" duration-ms="2358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:testcases.LoginPageTest@28701274]" started-at="2025-12-12T15:19:03 GST" name="testValidLogin" finished-at="2025-12-12T15:19:06 GST" duration-ms="2695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginPageTest@28701274]" started-at="2025-12-12T15:19:06 GST" name="tearDown" finished-at="2025-12-12T15:19:06 GST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.LoginPageTest -->
+      <class name="testcases.HomepageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.HomepageTest@f6efaab]" started-at="2025-12-12T15:18:30 GST" name="setUp" finished-at="2025-12-12T15:18:36 GST" duration-ms="6302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testGoToRegisterPage()[pri:1, instance:testcases.HomepageTest@f6efaab]" started-at="2025-12-12T15:18:36 GST" name="testGoToRegisterPage" finished-at="2025-12-12T15:18:37 GST" duration-ms="1181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGoToRegisterPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.HomepageTest@f6efaab]" started-at="2025-12-12T15:18:37 GST" name="tearDown" finished-at="2025-12-12T15:18:37 GST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.HomepageTest -->
+      <class name="testcases.CartAndCheckoutTest2">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartAndCheckoutTest2@4afcd809]" started-at="2025-12-12T15:21:33 GST" name="setUp" finished-at="2025-12-12T15:21:37 GST" duration-ms="4082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addTwoProductsAndPurchase()[pri:0, instance:testcases.CartAndCheckoutTest2@4afcd809]" started-at="2025-12-12T15:21:37 GST" name="addTwoProductsAndPurchase" finished-at="2025-12-12T15:21:55 GST" duration-ms="17813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTwoProductsAndPurchase -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.CartAndCheckoutTest2@4afcd809]" started-at="2025-12-12T15:21:55 GST" name="tearDown" finished-at="2025-12-12T15:21:55 GST" duration-ms="282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.CartAndCheckoutTest2 -->
+      <class name="testcases.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:37 GST" name="setUp" finished-at="2025-12-12T15:18:42 GST" duration-ms="4553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="positiveRegistrationTest()[pri:1, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:42 GST" name="positiveRegistrationTest" finished-at="2025-12-12T15:18:46 GST" duration-ms="3688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveRegistrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:46 GST" name="tearDown" finished-at="2025-12-12T15:18:46 GST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:46 GST" name="setUp" finished-at="2025-12-12T15:18:50 GST" duration-ms="4100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="negativeInvalidDOBTest()[pri:2, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:50 GST" name="negativeInvalidDOBTest" finished-at="2025-12-12T15:18:52 GST" duration-ms="2459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeInvalidDOBTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:52 GST" name="tearDown" finished-at="2025-12-12T15:18:53 GST" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:53 GST" name="setUp" finished-at="2025-12-12T15:18:57 GST" duration-ms="3736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="negativeInvalidPhoneTest()[pri:3, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:18:57 GST" name="negativeInvalidPhoneTest" finished-at="2025-12-12T15:19:00 GST" duration-ms="3823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeInvalidPhoneTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.RegistrationTest@36fc695d]" started-at="2025-12-12T15:19:00 GST" name="tearDown" finished-at="2025-12-12T15:19:01 GST" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.RegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
